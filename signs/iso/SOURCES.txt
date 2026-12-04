@@ -1,0 +1,17 @@
+ISO 7010 safety sign symbols used in the Gellings sign library.
+
+All files are from Wikimedia Commons, where each is marked Public domain
+(copyright: false). Editor metadata removed and a viewBox added so they
+scale cleanly; the artwork itself is unchanged.
+
+W001 General warning          https://commons.wikimedia.org/wiki/File:ISO_7010_W001.svg
+W011 Slippery surface         https://commons.wikimedia.org/wiki/File:ISO_7010_W011.svg
+W017 Hot surface              https://commons.wikimedia.org/wiki/File:ISO_7010_W017.svg
+P002 No smoking               https://commons.wikimedia.org/wiki/File:ISO_7010_P002.svg
+M004 Wear eye protection      https://commons.wikimedia.org/wiki/File:ISO_7010_M004.svg
+M008 Wear safety footwear     https://commons.wikimedia.org/wiki/File:ISO_7010_M008.svg
+M009 Wear protective gloves   https://commons.wikimedia.org/wiki/File:ISO_7010_M009.svg
+M011 Wash your hands          https://commons.wikimedia.org/wiki/File:ISO_7010_M011.svg
+E003 First aid                https://commons.wikimedia.org/wiki/File:ISO_7010_E003.svg
+
+Checked 4 December 2026.
