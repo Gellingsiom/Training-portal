@@ -206,21 +206,22 @@ const COURSES = {
     code: 'FOOD',
     lessons: [
       { t: 'The scheme and what inspectors look at', h: `
-        <p>The <b>Isle of Man Food Hygiene Scheme</b> is run by the Department of Environment, Food and Agriculture (DEFA). Inspections and published ratings begin in <b>January 2027</b>, and cafes, restaurants, takeaways and pubs serving meals are all inspected within a short window in early 2027.</p>
+        <p>The <b>Isle of Man Food Hygiene Scheme</b> is run by the Department of Environment, Food and Agriculture (DEFA). Published ratings begin in <b>January 2027</b>, and every business in the scheme will be inspected during the <b>first half of 2027</b>. Inspections are normally unannounced.</p>
+        <p>The scheme starts with <b>restaurants</b> (including pubs that serve food and hotel restaurants open to the public), <b>cafés and canteens</b>, and <b>takeaways</b>. Other food businesses may be added later, and every food business must meet food hygiene law whether it is in the scheme or not.</p>
         <h3>The rating scale</h3>
         <table>
           <tr><th>5</th><td>Very good</td></tr><tr><th>4</th><td>Good</td></tr><tr><th>3</th><td>Generally satisfactory</td></tr>
-          <tr><th>2</th><td>Improvement necessary</td></tr><tr><th>1</th><td>Major improvement necessary</td></tr><tr><th>0</th><td>Urgent improvement necessary</td></tr>
+          <tr><th>2</th><td>Some improvement necessary</td></tr><tr><th>1</th><td>Major improvement necessary</td></tr><tr><th>0</th><td>Urgent improvement necessary</td></tr>
         </table>
         <h3>Three things are assessed</h3>
         <ul>
-          <li><b>Hygienic food handling:</b> preparation, cooking, reheating, cooling and storage</li>
-          <li><b>Cleanliness and condition of the premises:</b> cleaning, layout, hand-wash facilities, waste and pest control</li>
-          <li><b>Confidence in management:</b> checks and records that show food is safe, and staff who know their food safety</li>
+          <li><b>Food handling:</b> how safely food is prepared, cooked, reheated, cooled and stored</li>
+          <li><b>Condition of the premises:</b> cleanliness, layout, lighting, ventilation, pest control and facilities</li>
+          <li><b>Food safety management:</b> the procedures, records and training that show food is kept safe</li>
         </ul>
         <p>The rating is about hygiene, not the quality of the food or the service. Ratings are published, so customers can see them.</p>
         <div class="key"><b>Key points</b>Everyone in the kitchen affects the rating. An inspector may ask any member of staff how they do their job safely, so the aim is good habits every day, not a tidy-up on inspection day.</div>
-        <p class="hint">This course is general good practice from Gellings, an independent supplier. It is not official guidance and cannot guarantee a rating. For official information see gov.im/foodhygienescheme.</p>` },
+        <p class="hint">This course is general good practice from Gellings, an independent supplier. It is not official guidance and cannot guarantee a rating. For official information see the <a href="https://www.gov.im/about-the-government/departments/environment-food-and-agriculture/regulation-directorate/environmental-health-unit/food-hygiene-scheme-fhs-isle-of-man" target="_blank" rel="noopener">Isle of Man Government's Food Hygiene Scheme page</a>.</p>` },
       { t: 'Personal hygiene and handwashing', h: `
         <p>People are one of the main ways bacteria and viruses reach food. Clean hands are the single most effective control.</p>
         <h3>Wash your hands</h3>
@@ -355,15 +356,16 @@ const COURSES = {
         </ul>
         <div class="key"><b>Key points</b>Clean first, then sanitise, and give the sanitiser its full contact time. Our COSHH course covers using these chemicals safely.</div>` },
       { t: 'Records and being inspection-ready', h: `
-        <p>"Confidence in management" is one of the three things assessed. It comes down to whether the business can <b>show</b> that food is kept safe, day in, day out.</p>
+        <p>"Food safety management" is one of the three things assessed. It comes down to whether the business can <b>show</b> that food is kept safe, day in, day out.</p>
         <h3>What good records look like</h3>
         <ul>
-          <li>A completed food safety management pack, such as <b>Safer Food Better Business</b></li>
+          <li>A documented food safety management system based on HACCP principles. <b>Safer Food Better Business</b> (SFBB) is the most common, but it isn't compulsory: any system that suits your business and shows how hazards are controlled is fine</li>
           <li>Temperature records up to date</li>
           <li>Cleaning schedule signed off daily</li>
           <li>Staff training recorded (keep your certificate from this course)</li>
           <li>Allergen information current and easy to find</li>
         </ul>
+        <p>Electronic records are accepted, as long as they are accurate, up to date and can be shown to the inspector on the day.</p>
         <h3>A simple daily check</h3>
         <table>
           <tr><th>How food is handled</th><td>Opened and prepared food date-labelled · right colour board and knife · fridge and cooking temperatures checked and recorded · raw and ready-to-eat apart · hands washed before food work and after breaks</td></tr>
@@ -377,11 +379,33 @@ const COURSES = {
           <li>Be ready to explain what <b>you</b> do: when you wash your hands, how you check a temperature, what you do with an allergy order</li>
         </ul>
         <a class="dl" href="checklists/daily-food-safety-checklist.pdf" download>Download the daily food safety checklist <span>PDF · A4</span></a>
-        <div class="key"><b>Key points</b>If it is done every day and written down, inspection day is just another day.</div>` }
+        <div class="key"><b>Key points</b>If it is done every day and written down, inspection day is just another day.</div>` },
+      { t: 'Your rating: what happens next', h: `
+        <p>Managers and supervisors should know how the rating process works after an inspection.</p>
+        <h3>Getting your rating</h3>
+        <ul>
+          <li>You get your rating <b>in writing</b>, with the reasons, either at the inspection or within <b>14 days</b></li>
+          <li>A rating of <b>5</b> is published online within <b>7 days</b> of the inspection</li>
+          <li>Ratings of <b>0 to 4</b> are published once the review period has ended</li>
+          <li>Below 5, the inspector explains what needs to improve and how quickly</li>
+          <li>A rating below 5 doesn't automatically mean a business is unsafe; it means some improvement is needed</li>
+        </ul>
+        <h3>If you think the rating is wrong</h3>
+        <ul>
+          <li>Talk to the Environmental Health Team first, so you understand how the rating was reached</li>
+          <li>You then have <b>21 days</b> from being told your rating to send a <b>request for a review</b>, using the official form</li>
+          <li>An officer who wasn't involved in the inspection reviews it, and you hear the outcome within 21 days</li>
+        </ul>
+        <h3>Once you've made improvements</h3>
+        <p>You can ask for a <b>re-rating inspection</b> without waiting for your next planned visit. Speak to an officer first, as there may be a charge. Planned inspections happen anywhere from every six months to around every two years, depending on the risk.</p>
+        <h3>Showing off your rating</h3>
+        <p>You can display your rating sticker in a window or near the entrance, and digital rating images are available on request for your website, social media and emails.</p>
+        <p>Official forms, guidance and free support sessions are listed in the <b>Official Isle of Man resources</b> section on the home page, or contact the Environmental Health Team on <b>fhs@gov.im</b> or <b>01624 685894</b>.</p>
+        <div class="key"><b>Key points</b>Read the inspector's reasons, fix what they found, and use a review or re-rating inspection where it's justified.</div>` }
     ],
     quiz: [
       { q:'Under the Isle of Man Food Hygiene Scheme, what does a rating of 5 mean?', a:['Very good','Urgent improvement necessary','Generally satisfactory','The food tastes excellent'], why:'Ratings run from 5 (very good) to 0 (urgent improvement necessary), and are about hygiene, not taste.' },
-      { q:'Which of these is NOT one of the three things the scheme assesses?', a:['The quality and presentation of the food','Hygienic food handling','Cleanliness and condition of the premises','Confidence in management'], why:'The rating covers handling, premises and management. It does not judge food quality or service.' },
+      { q:'Which of these is NOT one of the three things the scheme assesses?', a:['The quality and presentation of the food','Food handling','Condition of the premises','Food safety management'], why:'The rating covers food handling, the premises and food safety management. It does not judge food quality or service.' },
       { q:'You have had sickness and diarrhoea. When can you go back to handling food?', a:['When you have been symptom-free for 48 hours','As soon as you feel better','The next morning','Straight away if you wear gloves'], why:'Stay away from food handling until 48 hours after symptoms stop, and tell your manager.' },
       { q:'Where should raw meat be stored in a fridge that also holds ready-to-eat food?', a:['Below the ready-to-eat food, covered','Above the ready-to-eat food','Next to it on the same shelf','Anywhere there is space'], why:'Raw food goes at the bottom so nothing can drip onto ready-to-eat food.' },
       { q:'In the standard colour code, which chopping board is used for raw meat?', a:['Red','Green','Yellow','White'], why:'Red is raw meat. Yellow is cooked meat, green is salad and fruit, white is bakery and dairy.' },
@@ -389,6 +413,8 @@ const COURSES = {
       { q:'What does a "use by" date tell you?', a:['It is about safety: do not use the food after this date','It is only about quality','It is the date the food was delivered','It can be ignored if the food smells fine'], why:'Use by is a safety date. Best before is about quality.' },
       { q:'A customer says they have a nut allergy and asks if a dish is safe. What should you do?', a:['Check the allergen information or ask the person in charge','Say it is probably fine','Tell them cooking will destroy the nuts','Pick out any nuts you can see'], why:'Never guess. Cooking does not remove allergens and traces can cause a reaction.' },
       { q:'What is the correct order for a two-stage clean of a food-contact surface?', a:['Clean with detergent first, then sanitise and allow the contact time','Sanitise first, then wipe with a dry cloth','Spray sanitiser and wipe it off immediately','Rinse with cold water only'], why:'Sanitiser cannot work through grease and dirt, and needs its full contact time.' },
+      { q:'Your business gets a rating of 3 and you think it is wrong. After talking to the Environmental Health Team, how long do you have to request a review?', a:['21 days from being told your rating','24 hours','6 months','There is no way to challenge a rating'], why:'You have 21 days, including weekends and public holidays, to send the official review form.' },
+      { q:'Do you have to use Safer Food Better Business?', a:['No, any suitable documented system based on HACCP principles is fine','Yes, it is the only system allowed','Only if you sell takeaway food','No, records are not needed at all'], why:'SFBB is common but not compulsory. Electronic records are accepted too.' },
       { q:'A fridge reads 11°C at your morning check. What should you do?', a:['Act on it, tell the person in charge and record what was done','Write down 5°C so the record looks right','Ignore it until the next check','Open the door to let it settle'], why:'Records must be honest. Take action, report it and note what you did.' }
     ]
   },
@@ -463,6 +489,7 @@ const COURSES = {
         <p>Say so. "I'm sorry, I can't be certain that dish is safe for you" is far better than a guess. Offer a dish you <b>can</b> be sure of, or none.</p>
         <h3>Deliveries and substitutions</h3>
         <p>If a supplier sends a substitute product or a recipe changes, check the label and update the allergen record <b>before</b> the product is used.</p>
+        <p>Want to go further? The Food Standards Agency runs <a href="https://allergytraining.food.gov.uk/" target="_blank" rel="noopener">free online allergen training</a> with its own certificate.</p>
         <div class="key"><b>Key points</b>Ask, record, check, tell the kitchen, prepare safely, serve separately.</div>` },
       { t: 'If a customer has a reaction', h: `
         <h3>Signs of a severe reaction (anaphylaxis)</h3>
@@ -1328,6 +1355,31 @@ const DOWNLOADS = [
   ['staff-training-record','Staff Training Record','Who has done which course, when, and when the refresher is due.','Landscape']
 ];
 
+/* ============ OFFICIAL RESOURCES (links out, not hosted here) ============ */
+const RESOURCES = [
+  ['Isle of Man Government', [
+    ['Food Hygiene Scheme (FHS)', 'How ratings work, inspections, reviews, re-ratings and support.', 'https://www.gov.im/about-the-government/departments/environment-food-and-agriculture/regulation-directorate/environmental-health-unit/food-hygiene-scheme-fhs-isle-of-man'],
+    ['Food Hygiene Scheme FAQs', 'Answers to common questions, including records and SFBB.', 'https://www.gov.im/about-the-government/departments/environment-food-and-agriculture/regulation-directorate/environmental-health-unit/food-hygiene-scheme-fhs-isle-of-man/isle-of-man-food-hygiene-scheme-explained-answering-your-faqs'],
+    ['Food safety guidance', 'DEFA guidance on allergens, labelling, food safety management and more.', 'https://www.gov.im/about-the-government/departments/environment-food-and-agriculture/regulation-directorate/environmental-health-unit/food-safety-guidance'],
+    ['Book: What to expect when you\u2019re inspected', 'Free DEFA presentation on inspections and how ratings are decided.', 'https://tinyurl.com/yb8awvf6'],
+    ['Book: Safer Food Better Business workshop', 'Free DEFA workshop on completing and using an SFBB pack.', 'https://tinyurl.com/4mymywy6'],
+    ['Request for a review (form)', 'Use within 21 days if you think your rating is wrong. PDF.', 'https://www.gov.im/media/documents/defa/regulation-directorate/environmental-health-unit/food-hygiene-scheme/Request-For-A-Review.pdf'],
+    ['Request a re-inspection visit (form)', 'Ask for a re-rating once you\u2019ve made improvements. PDF.', 'https://www.gov.im/media/documents/defa/regulation-directorate/environmental-health-unit/food-hygiene-scheme/Request-A-Re-Inspection-Visit.pdf'],
+    ['Request for early publication (form)', 'Ask for your rating to be published before the review period ends. PDF.', 'https://www.gov.im/media/documents/defa/regulation-directorate/environmental-health-unit/food-hygiene-scheme/Request-For-Early-Publication.pdf'],
+    ['Home caterers guide', 'DEFA guide for food businesses run from a home kitchen. PDF.', 'https://www.gov.im/media/documents/defa/regulation-directorate/environmental-health-unit/food-safety-guidance/home-bakers-food-saftey-pack.pdf']
+  ]],
+  ['Food Standards Agency', [
+    ['Safer Food Better Business for caterers', 'The free food safety management pack most kitchens use.', 'https://www.food.gov.uk/business-guidance/safer-food-better-business-for-caterers'],
+    ['SFBB for residential care homes', 'The care home supplement to the SFBB pack.', 'https://www.food.gov.uk/business-guidance/safer-food-better-business-supplement-for-residential-care-homes'],
+    ['SFBB for retailers', 'Version for shops selling food.', 'https://www.food.gov.uk/business-guidance/safer-food-better-business-for-retailers'],
+    ['SFBB for Chinese and Indian cuisine', 'Versions written for these kitchens.', 'https://www.food.gov.uk/business-guidance/safer-food-better-business-sfbb'],
+    ['SFBB diary refill pages', 'Printable weekly diary pages for your SFBB pack. PDF.', 'https://www.food.gov.uk/sites/default/files/media/document/diary-weekreview%20%281%29.pdf'],
+    ['Free allergen training', 'Online allergy awareness courses with a certificate.', 'https://allergytraining.food.gov.uk/'],
+    ['Avoiding cross-contamination', 'Guidance on keeping raw and ready-to-eat food apart.', 'https://www.food.gov.uk/business-guidance/avoiding-cross-contamination-in-your-food-business'],
+    ['MyHACCP', 'Free tool to build a HACCP plan if SFBB doesn\u2019t suit your business.', 'https://myhaccp.food.gov.uk/']
+  ]]
+];
+
 /* ============ STATE ============ */
 let S = { user:null, courses:{} };
 try { const raw = localStorage.getItem(CONFIG.storeKey); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch(e){}
@@ -1391,7 +1443,7 @@ function vHome(){
     <div class="eyebrow">Free for Gellings customers · Food Hygiene Scheme ratings from January 2027</div>
     <h1>Train your team in the time it takes to have a <em>brew</em>.</h1>
     <p>Short, plain-English courses for the people who use our products every day. Work through the lessons on any phone, pass the quiz and print your certificate.</p>
-    <div class="cta"><button class="btn brass" data-start="food">Start Food Hygiene: Aim for 5</button><a class="btn light" href="#courses">See all courses</a><a class="btn light" href="#downloads">Free checklists</a></div>
+    <div class="cta"><button class="btn brass" data-start="food">Start Food Hygiene: Aim for 5</button><a class="btn light" href="#courses">See all courses</a><a class="btn light" href="#downloads">Free checklists</a><a class="btn light" href="#official">Official IoM resources</a></div>
   </div></div>
 
   <section class="steps"><div class="wrap">
@@ -1413,6 +1465,13 @@ function vHome(){
     <h2>Free printable checklists</h2>
     <p style="max-width:62ch">The records inspectors and clients ask to see, ready to print and fill in. Free for Gellings customers.</p>
     <div class="grid">${DOWNLOADS.map(([f,t,d,o]) => `<div class="card dlcard"><div class="meta">PDF · A4 ${o}</div><h3>${t}</h3><p>${d}</p><a class="btn ghost" href="checklists/${f}.pdf" download>Download</a></div>`).join('')}</div>
+  </div></section>
+
+  <section id="official" style="padding-top:0"><div class="wrap">
+    <h2>Official Isle of Man resources</h2>
+    <p style="max-width:66ch">Free guidance, forms, training and workshops from the Isle of Man Government and the Food Standards Agency to help you prepare for the Food Hygiene Scheme. These links open the official websites.</p>
+    ${RESOURCES.map(([g, items]) => `<h3 style="margin-top:24px">${g}</h3><div class="grid">${items.map(([t,d,u]) => `<div class="card dlcard"><h3>${t}</h3><p>${d}</p><a class="btn ghost" href="${u}" target="_blank" rel="noopener">Open \u2197</a></div>`).join('')}</div>`).join('')}
+    <p class="hint" style="margin-top:16px">Questions about the scheme: Environmental Health Team, fhs@gov.im or 01624 685894. Gellings isn\u2019t responsible for content on these external sites.</p>
   </div></section>
 
   <section class="band"><div class="wrap">
